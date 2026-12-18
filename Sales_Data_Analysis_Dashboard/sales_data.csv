@@ -1,0 +1,25 @@
+Date,Category,Region,Product,Unit_Price,Quantity,Sales
+2026-01-05,Electronics,East,Laptop,65000,2,130000
+2026-01-12,Furniture,West,Office Chair,8500,5,42500
+2026-02-03,Clothing,North,Jacket,2500,12,30000
+2026-02-18,Electronics,South,Headphones,3000,18,54000
+2026-03-02,Furniture,East,Desk,12000,4,48000
+2026-03-14,Clothing,West,Shirt,1200,25,30000
+2026-04-07,Electronics,North,Smartphone,28000,6,168000
+2026-04-19,Furniture,South,Bookshelf,7000,7,49000
+2026-05-06,Clothing,East,Shoes,3500,10,35000
+2026-05-21,Electronics,West,Tablet,22000,3,66000
+2026-06-09,Furniture,North,Sofa,32000,2,64000
+2026-06-23,Clothing,South,Jeans,1800,20,36000
+2026-07-04,Electronics,East,Monitor,14000,8,112000
+2026-07-16,Furniture,West,Dining Table,24000,3,72000
+2026-08-08,Clothing,North,T-shirt,800,35,28000
+2026-08-20,Electronics,South,Keyboard,1800,22,39600
+2026-09-11,Furniture,East,Lamp,2200,14,30800
+2026-09-25,Clothing,West,Dress,2800,9,25200
+2026-10-02,Electronics,North,Camera,45000,2,90000
+2026-10-18,Furniture,South,Bed,38000,2,76000
+2026-11-07,Clothing,East,Sweater,2100,15,31500
+2026-11-19,Electronics,West,Printer,9500,5,47500
+2026-12-03,Furniture,North,Cabinet,11000,6,66000
+2026-12-14,Clothing,South,Cap,600,30,18000
